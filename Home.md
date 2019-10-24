@@ -1,6 +1,6 @@
 Welcome to the HTML-fun wiki!
 # Layout
-Each of the projects I put up here will have a script.js file, a style.css file, and probably just an index.html file. Not named anything special, but they're grouped together. Most of my ideas can't sustain much, so like my first project here they are finished with just one page
+Each of the projects I put up here will have a script.js file, a style.css file, and probably just an index.html file. Additional, required image files are also uploaded. Each file has a note for which project it belongs to. Most of my ideas can't sustain much, so like my first project here they are finished with just one page
 # Use
 Anyone can copy and expand this code; I'd be honored if you did, that means somebody noticed it! I like to do my coding in Repl.it, so I just copy the code over here once I'm done. Repl.it also hosts projects, so you can actually go to a real webpage and use my stuff for yourself.
 # Myself
