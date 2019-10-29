@@ -5,10 +5,10 @@ This is just a basic calculator, with +, -, x, /, ^, (, and ). There's also some
 
 ## New Versions
 ### Version 1.1 (7/31/19)
-An indicator below the equation shows at which point the user is working.
-Bug fixes:
-    close parentheses can no longer be added unless there are more open than close parentheses
-    after the answer is calculated by the equals button, the in-code and display equations reset to be as if the answer  was entered in
+An indicator below the equation shows at which point the user is working.  
+Bug fixes:  
+* close parentheses can no longer be added unless there are more open than close parentheses
+* after the answer is calculated by the equals button, the in-code and display equations reset to be as if the answer  was entered in
 
 link: [calculator](https://calculator--dogfun.repl.co/)
 
