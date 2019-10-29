@@ -6,12 +6,13 @@ Started 10/12/19, Version 1 10/21/19
 This is exactly what it sounds like: the game 2048, but with Pikachus (and Pichus, and Raichus) instead of numbers. I made it at the request of my mother, who likes Detective Pikachu because it had Ryan Reynolds in it. In her honor, the highest attainable Raichu is a one with a detective hat.
 
 ## New Versions
-Nothing right now, but some ideas:
-* a reset button, so a new game doesn't require reloading the whole page
-* a "dictionary" to show which pikachu corresponds with which number
-* making the player win automatically if they get past the last Pikachu picture available
-* a scoreboard showing "high scores" for either the current page refresh or for all time
+# Version 2.0 (10/28/19)
+Some layout changes (adding sidebars and making it responsive)  
+A reset button which reset the game without requiring the page to be reloaded  
+A dictionary button which toggles a dictionary of pikachus and their respective values to show or hide  
+Bug Fixes:
+* a new tile does not appear when no movement occurs
 
 link: [Pikachu 2048](https://pikachu-2048--dogfun.repl.co/)
 
-how to use: Use the arrow keys to indicate which direction the tiles should slide. If there are no available moves, then you lose. Making same-value tiles collide and combine increases your score
+how to use: Use the arrow keys or WASD to indicate which direction the tiles should slide. If there are no available moves, then you lose. Making same-value tiles collide and combine increases your score
